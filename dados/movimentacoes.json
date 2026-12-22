@@ -1,0 +1,1430 @@
+[
+ {
+  "d": "2026-12-01",
+  "t": "saida",
+  "n": "Krys Haana Santos Pereira",
+  "u": "Escola Municipal Guido Alves Cardoso",
+  "x": ""
+ },
+ {
+  "d": "2026-11-16",
+  "t": "saida",
+  "n": "Joao Lima dos Santos Filho",
+  "u": "Escola Municipal João Ferreira Gomes",
+  "x": ""
+ },
+ {
+  "d": "2026-11-03",
+  "t": "entrada",
+  "n": "Vaneza da Silva Oliveira",
+  "u": "Creche Nossa Infância Josefa Gregorio Martiniano",
+  "x": ""
+ },
+ {
+  "d": "2026-11-03",
+  "t": "saida",
+  "n": "Jeferson Vieira Machado",
+  "u": "Creche Nossa Infância Jesus Pequenino",
+  "x": ""
+ },
+ {
+  "d": "2026-11",
+  "t": "afastado",
+  "n": "Mirella Tatiane da Silva Mariano",
+  "u": "Escola Municipal Professora Laurita Coelho Leda Ferreira",
+  "x": ""
+ },
+ {
+  "d": "2026-11",
+  "t": "afastado",
+  "n": "Maria Aparecida da Silva Santos",
+  "u": "EMETI Ana Leopoldina dos Santos",
+  "x": ""
+ },
+ {
+  "d": "2026-10-21",
+  "t": "entrada",
+  "n": "Danilo Santana de Sa",
+  "u": "Creche Nossa Infância Pequenos e Brilhantes",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Ánderson Emanuel Cavalcante Silva",
+  "u": "Creche Nossa Infância Pequenos Aprendizes",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Weberton Douglas Nunes de Andrade",
+  "u": "Creche Nossa Infância Universo das Cores",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Vitoria Lopes de Sousa",
+  "u": "Creche Nossa Infância Pequeno Samuel",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Uandson Ramos de Souza",
+  "u": "Creche Nossa Infância Jardim da Infancia",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Stephani Camila de Brito Lins",
+  "u": "Creche Nossa Infância Benedito Barbosa dos Santos",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Maria Luisa Albuquerque Porto",
+  "u": "Creche Nossa Infância Jardim da Primavera",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Marcelo Henrique de Morais Parente Andrade",
+  "u": "Creche Nossa Infância Professora Isabel Cristina de Oliveira",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Luiza Marianne Evangelista da Silva",
+  "u": "Creche Nossa Infância Joana Leite Eudamidas do Nascimento (antiga Nova Geração)",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Kamilla Raíza dos Santos Porfirio",
+  "u": "Nossa Infância Irmã Dourado",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Júlio César Coelho Barbosa",
+  "u": "Creche Nossa Infância Passo Firme",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "João Victor Vieira de Sousa",
+  "u": "Creche Nossa Infância Maria Luisa Nogueira Ferreira da Silva",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Joao Vitor de Sousa Matos",
+  "u": "Creche Nossa Infância Lar Crianca Feliz",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Joao Gabriel Silva Neves",
+  "u": "Creche Nossa Infância Cantinho da Felicidade",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Jefferson de Souza Lima",
+  "u": "Creche Nossa Infância Joana Antonia da Silva",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Jaiane Bandeira Coelho",
+  "u": "Creche Nossa Infância Cicera Maria da Silva",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Isabela do Nascimento Mendes",
+  "u": "Creche Nossa Infância Claudiana Barbosa de Souza",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Hitalo Costa Delmondes",
+  "u": "Creche Nossa Infância Recanto Feliz",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Giuseppe Rodrigues de Brito Filho",
+  "u": "Creche Nossa Infância Ingrid e Gabriel",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Gildson Ramos da Silva",
+  "u": "Escola Municipal Marechal Rondon",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Daniel Ramos Gomes dos Santos",
+  "u": "Nossa Infância Dr. Edvaldo Santana",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Cleilton Souza Lopes da Silva",
+  "u": "Nossa Infância Professora Elizângela Santos Oliveira",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Caik Silva Gomes de Sa",
+  "u": "EMEITI Nossa Infância Mais Manoel Rodrigues dos Santos – Irmão Mano",
+  "x": ""
+ },
+ {
+  "d": "2026-10-05",
+  "t": "entrada",
+  "n": "Arthur Vinicius de Siqueira Diniz",
+  "u": "EMETI Professora Ana Patrícia da Conceição",
+  "x": ""
+ },
+ {
+  "d": "2026-09-22",
+  "t": "entrada",
+  "n": "Jose Emerson Ferreira",
+  "u": "Creche Nossa Infância Eugenia Ferreira",
+  "x": ""
+ },
+ {
+  "d": "2026-09-17",
+  "t": "saida",
+  "n": "Mauricio Gonçalves da Silva",
+  "u": "Creche Nossa Infância Estrela Maior",
+  "x": ""
+ },
+ {
+  "d": "2026-09",
+  "t": "afastado",
+  "n": "José Pereira da Silva",
+  "u": "Escola Municipal Dom Antonio Malan",
+  "x": ""
+ },
+ {
+  "d": "2026-08-10",
+  "t": "entrada",
+  "n": "Joao Paulo de Sousa Rodrigues",
+  "u": "Escola Municipal Dr. José Araujo de Souza",
+  "x": ""
+ },
+ {
+  "d": "2026-08-04",
+  "t": "entrada",
+  "n": "David Vieira de Sá",
+  "u": "Escola Municipal Francisco Rodrigues Santana",
+  "x": ""
+ },
+ {
+  "d": "2026-07-27",
+  "t": "saida",
+  "n": "Aline Andrade de Menezes",
+  "u": "Creche Nossa Infância Recanto Feliz",
+  "x": ""
+ },
+ {
+  "d": "2026-07-20",
+  "t": "entrada",
+  "n": "Wesley Costa Carvalho",
+  "u": "Nossa Infância João Paulo I",
+  "x": ""
+ },
+ {
+  "d": "2026-07-20",
+  "t": "cargo",
+  "n": "Valeria Cristina de Souza Santos",
+  "u": "EMETI Professora Yolanda Maria Almeida da Silva",
+  "x": "PROF EDUC INFANTIL E ANOS INICIAS DO ENSINO FUND."
+ },
+ {
+  "d": "2026-07-20",
+  "t": "entrada",
+  "n": "Railson Lopes da Silva Santos",
+  "u": "Escola Municipal Professor Ricardo Rodrigues de Miranda",
+  "x": ""
+ },
+ {
+  "d": "2026-07-20",
+  "t": "entrada",
+  "n": "Henrique Mateus de Sá Bastos",
+  "u": "Creche Nossa Infância Pingo de Sabedoria",
+  "x": ""
+ },
+ {
+  "d": "2026-07-20",
+  "t": "entrada",
+  "n": "Carla Aparecida da Silva Pereira",
+  "u": "Creche Nossa Infância Aquarela das Letras",
+  "x": ""
+ },
+ {
+  "d": "2026-07-20",
+  "t": "entrada",
+  "n": "Bruno Barboza da Silva",
+  "u": "Creche Nossa Infância Vovo Lira",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Ytalo Nascimento Simoa",
+  "u": "Escola Municipal Josefa Izabel Sena",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Yan de Morgado Silva",
+  "u": "Creche Nossa Infância Carrossel Encantado",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Yan Lucas Lubarino dos Santos",
+  "u": "Creche Nossa Infância Santa Luisa de Marillac",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Wotson Lucas Alves da Silva",
+  "u": "Escola Municipal Professor José Joaquim",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Wilton Marcos Belmiro Lopes",
+  "u": "Nossa Infância João Nunes Corcino",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Wilson Ribeiro de Moura Nascimento",
+  "u": "Escola Municipal Professor Nicolau Boscardin",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "William Deivyd Lima Souza",
+  "u": "Nossa Infância Maria Wilza Barros",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Vyrna Siqueira Cavalcante",
+  "u": "Escola Municipal Professora Maria Odete Sampaio Gomes",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Vinícius da Silva Araújo",
+  "u": "EMEITI Nossa Infância Mais Dom Idílio José Soares",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Victor Oliveira Raimundo Guimarães",
+  "u": "Escola Municipal Ariano Suassuna",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Victor Manoel Alves dos Santos",
+  "u": "Escola Municipal José Nunes de Santana",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Tarsila Roque de Lima Pereira",
+  "u": "Nossa Infância Hildete Lustosa Cantareli Cavalcanti",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Tarcísio Antonio Pereira Alencar",
+  "u": "Nossa Infância Edite Bezerra",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Sarah dos Santos Silva",
+  "u": "Nossa Infância Joaquim Sebastião de Souza",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Samiris Evilyn Ferreira Brandão",
+  "u": "Nossa Infância Maria Nunes da Silva",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Rogério do Nascimento Oliveira",
+  "u": "Nossa Infância Maria Anunciada de Oliveira",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Rhayslã Thatiago dos Santos Vasconcelos",
+  "u": "Escola Municipal Maria Clara Machado",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Renata da Silva Enricone",
+  "u": "Nossa Infância Maria Gorete da Silva de Souza",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Raphael Cavalcanti de Queiroz",
+  "u": "Escola Municipal Professor Walter Gil",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Raiana Rodrigues Marques",
+  "u": "Nossa Infância CAIC",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Petala Martins Lopes de Souza",
+  "u": "Escola Municipal Jeconias José dos Santos",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Pedro Bernardo dos Santos",
+  "u": "EMEITI Nossa Infância Mais Joana Lima da Silva",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Paulo Vítor Fernandes Ribeiro",
+  "u": "EMEITI Nossa Infância Mais Izanice Nascimento Santos Sol Posto",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Paulo Ricardo de Oliveira Carvalho",
+  "u": "Creche Nossa Infância Euraniva do Nascimento",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Natanael Euzebio Ferreira da Silva",
+  "u": "Nossa Infância Maria de Fátima Oliveira Vasconcelos",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Millene Miranda da Silva",
+  "u": "Escola Municipal Moises Barreto dos Santos",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Maurilio de Araujo Lima",
+  "u": "Nossa Infância Irmã Viana",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Mauricio Gonçalves da Silva",
+  "u": "Creche Nossa Infância Estrela Maior",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Matheus dos Santos Belfort Prates",
+  "u": "EMEITI Nossa Infância Mais José Antônio da Silva",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Matheus Lima Alves",
+  "u": "Creche Nossa Infância Espaço Bambolê",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Mateus de Almeida Ribeiro",
+  "u": "Creche Nossa Infância Maria do Socorro Granja",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Marllos Souza Oliveira",
+  "u": "Nossa Infância Professora Rita Amorim",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Marina Eduarda dos Santos Alves",
+  "u": "Escola Municipal Nossa Senhora Rainha dos Anjos - CAIC",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Maria Gabriely de Carvalho Santos",
+  "u": "Escola Municipal 21 de Setembro",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Maria Clara Carvalho Souza",
+  "u": "Creche Nossa Infância Doce Alegria",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Maria Alice Sousa Mendes",
+  "u": "EMETI Camila Branco de Almeida",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Marcos Felipe da Silva",
+  "u": "Creche Nossa Infância Nossa Senhora Maria Auxiliadora",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Marcos Elio Pereira da Silva",
+  "u": "Creche Nossa Infância Vovo Germano Bezerra",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Maiana Vieira dos Santos",
+  "u": "Escola Municipal Luiz Rodrigues de Araújo",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Luiz Fernando Ferreira Kardoso",
+  "u": "Creche Nossa Infância Clara Maria da Conceição",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Luiz Fernando Barbosa da Silva",
+  "u": "Nossa Infância José Almeida da Silva",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Luiz Eduardo Rodrigues",
+  "u": "EMEITI Nossa Infância Mais Gabriel Moreira",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Luiz Alvaro da Silva Lemos",
+  "u": "Nossa Infância Terezinha de Alencar Lacerda",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Luciano Brandão da Cruz",
+  "u": "Nossa Infância Ernestina Santos Nunes",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Lucas Rodrigues Junior",
+  "u": "EMETI Terra da Liberdade",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Lucas Amorim Costa",
+  "u": "Escola Municipal Julia Elisa Coelho",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Luana Soares Matias",
+  "u": "Escola Municipal Nossa Senhora das Graças",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Luan Sousa Miranda",
+  "u": "Escola Municipal Professora Maroquinha",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Laísa Cristina Ribeiro de Lira",
+  "u": "EMEITI Nossa Infância Mais Edilson de Souza Alves",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Lazaro Rian da Silva Oliveira",
+  "u": "Escola Municipal João Rodrigues de Macedo",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Lavinea Souza Santos",
+  "u": "Creche Nossa Infância Maria Antonia",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Krys Haana Santos Pereira",
+  "u": "Escola Municipal Guido Alves Cardoso",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Kauan Rodrigues Brandao",
+  "u": "Nossa Infância Rita Luiza da Silva",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Katarinny de Souza Gomes Santana e Silva",
+  "u": "Nossa Infância Joana Isaías de Souza",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Juliana de Souza Pereira",
+  "u": "Escola Municipal Manoel Alves Nogueira",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "João Pedro Monteiro Rosa Bezerra",
+  "u": "Creche Nossa Infância Luiz Saturnino de Lima",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "João Pedro Carvalho Souza",
+  "u": "Nossa Infância Dona Cinobe",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "João Henrique dos Santos e Souza",
+  "u": "Nossa Infância Dr Nestor Cavalcante",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "José Pereira da Silva",
+  "u": "Escola Municipal Dom Antonio Malan",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "José Elvis Cintra Diniz Lins",
+  "u": "Nossa Infância Maria Adnair Diniz Viana Barbosa",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "José Dantas da Silva Neto",
+  "u": "Escola Municipal Ricardo Soares Coelho",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Jose Venicios da Silva Araujo",
+  "u": "Creche Nossa Infância Estrelas Brilhantes",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Jonas Gomes de Sousa",
+  "u": "Escola Municipal Maria Soledade Alves",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Joao Lima dos Santos Filho",
+  "u": "Escola Municipal João Ferreira Gomes",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Jefferson Akira Barros de Oliveira",
+  "u": "Creche Nossa Infância Cantinho Maria Lins",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Jeferson Vieira Machado",
+  "u": "Creche Nossa Infância Jesus Pequenino",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Jady Santana Valentim",
+  "u": "Nossa Infância Iara Cristina dos Santos",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Jade Katlen Wesley de Sena",
+  "u": "EMEITI Nossa Infância Mais Josefa Pereira da Costa Ferreira",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Italo dos Santos Viana",
+  "u": "Escola Municipal João Nunes",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Ismael Passos Eloi",
+  "u": "Escola Municipal Paulo Freire",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Hellen Kettely Macedo Pereira",
+  "u": "Escola Municipal Professora Anete Rolim de Albuquerque Gomes",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Harlley Mc Lee Alves da Silva",
+  "u": "Escola Municipal Eduardo Souza",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Handeson Renato Guimarães",
+  "u": "Creche Nossa Infância Turma da Fantasia",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Gustavo Antonio dos Santos Lima",
+  "u": "Nossa Infância Rosiclea de Lima (tia Rosiclea)",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Graziela Ramos dos Santos",
+  "u": "Escola Municipal José Esmerindo Ribeiro",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Gottardo Gonçalves de Almeida",
+  "u": "EMEITI Nossa Infância Mais Dr. Washington Barros",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Gleicyari Ferreira de Oliveira Silva Barros",
+  "u": "Nossa Infância Cantinho da Criança",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Gilmar de Souza Silva",
+  "u": "EMEITI Nossa Infância Mais Tia Dulcinéia",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Gildeane Pereira Silva Leandro",
+  "u": "Creche Nossa Infância Crianca Esperanca",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Gabriela Correia da Silva Reis",
+  "u": "Nossa Infância Fausta Siqueira",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Gabriel de Menezes Gonçalves",
+  "u": "Escola Municipal Eduardo Campos",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Gabriel Barbosa e Souza",
+  "u": "Creche Nossa Infância Balao Magico",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Francisco Welington Moreira Palácio",
+  "u": "Nossa Infância Nosso Espaço",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Fernando Henrique Oliveira da Silva",
+  "u": "Escola Municipal Neli Maria Santana",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Felipe Rodrigues da Silva",
+  "u": "Nossa Infância Raimunda Benta de Jesus",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Fabrício Fernandes Vieira",
+  "u": "Creche Nossa Infância Nosso Lar",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Fabio Silva Mendes",
+  "u": "Escola Municipal João Batista dos Santos",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Fabio Ribeiro Almeida",
+  "u": "Nossa Infância Tereza Maria de Amorim",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Eryka Nayara Ribeiro da Silva",
+  "u": "Nossa Infância Maria Teresa Brennand Coelho",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Ericles Oliveira Nunes",
+  "u": "Nossa Infância David Francisco dos Santos",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Erica Bruna da Mata Nunes",
+  "u": "Creche Nossa Infância Gabriel Barbosa da Silva",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Eric de Lima Sousa",
+  "u": "EMEITI Nossa Infância Mais Deputado Honório Rocha",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Eric Silva Costa",
+  "u": "Nossa Infância Dr Cicero Luz",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Emilia Nunes de Sá",
+  "u": "Escola Municipal Nossa Senhora Aparecida",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Emanuel Victor Rabelo França",
+  "u": "Escola Municipal Professora Zélia Matias",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Eduardo dos Santos",
+  "u": "Creche Nossa Infância Espaco Bringel",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Eduardo de Souza Ribeiro",
+  "u": "Escola Municipal Professora Sirlânea Alves Martins",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Eduardo Passos de Souza",
+  "u": "Escola Municipal Osorio Leonidas de Siqueira",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Edivaldo Teixeira Ribeiro Junior",
+  "u": "Creche Nossa Infância Casinha do Brincar",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Diego de Lima",
+  "u": "Escola Municipal Professora Lucia Moreira de Lima Souza",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Diego Mickael de Sa Pereira",
+  "u": "Nossa Infância Professora Evany Carvalho Figueiredo",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Dayvson de Jesus Sales",
+  "u": "Escola Municipal Ricardina Ferreira da Silva",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Davi Bezerra Cavalcanti",
+  "u": "Escola Municipal Jacob Ferreira",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Daniel dos Santos",
+  "u": "EMEITI Nossa Infância Mais Rui Amorim",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Daniel Santos Assis de Jesus",
+  "u": "Creche Nossa Infância Raio de Luz",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Daniel Leandro de Souza Guimarães",
+  "u": "Nossa Infância Osório Leonidas de Siqueira",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Daniel Barbosa dos Santos Silva",
+  "u": "Creche Nossa Infância Conviver e Crescer",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Cleandson Nascimento Sobral",
+  "u": "Nossa Infância Esmelinda Roberta de Araújo",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Chandler Belchior de Sá",
+  "u": "Creche Nossa Infância Leôncio Avelino Alves (antiga Paraíso Infantil)",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Carlos Leonardo de Souza Silva",
+  "u": "Escola Municipal Professora Bárbara Maria Ribeiro Neta Santana",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Caio Rodrigo Barbosa Araujo",
+  "u": "Escola Municipal Santa Terezinha",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Bruna dos Santos Gama Amorim",
+  "u": "Nossa Infância João de Deus",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Briza Mateus dos Santos",
+  "u": "Nossa Infância Maria de Lourdes Oliveira de Almeida",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Beatriz Macedo Coelho",
+  "u": "Escola Municipal José Cícero de Amorim",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Antonio Fernando de Oliveira Nascimento",
+  "u": "Escola Nova São Gonçalo",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Ana Luiza Freitas Alencar",
+  "u": "EMETI Felix Manoel dos Santos",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Ana Jade de Lis da Silva",
+  "u": "Nossa Infância Wallisson Pedro Souza de Sa",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Ana Claudia Ferreira Chaves",
+  "u": "Creche Nossa Infância Reino Encantado",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Ana Caroline Monteiro Cavalcanti",
+  "u": "EMEITI Nossa Infância Mais Diva Maria de Araújo (antes: Nossa Infância N-10)",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Allan Bismarck de Souza Santos",
+  "u": "Creche Nossa Infância Lar Sao Tiago",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Alfredo Cerqueira Alves Filho",
+  "u": "Escola Municipal Professora Maria Elza Macedo Queiroz",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Alexandre Damasceno Alencar de Souza",
+  "u": "Nossa Infância Dr Cardoso de Sá",
+  "x": ""
+ },
+ {
+  "d": "2026-07-15",
+  "t": "entrada",
+  "n": "Adriano Styven Lisboa",
+  "u": "EMEITI Nossa Infância Mais Rosicleide de Souza Silva",
+  "x": ""
+ },
+ {
+  "d": "2026-06",
+  "t": "unidade",
+  "n": "Valeria Cristina de Souza Santos",
+  "u": "EMETI Professora Yolanda Maria Almeida da Silva",
+  "x": "EMETI Lívia Cléa Viana Coelho"
+ },
+ {
+  "d": "2026-06",
+  "t": "unidade",
+  "n": "Naiade Nara Ferreira dos Santos",
+  "u": "EMETI Monsenhor Bernardino",
+  "x": "SEDUCE"
+ },
+ {
+  "d": "2026-06",
+  "t": "unidade",
+  "n": "Iasmin Alves Monte Negro",
+  "u": "EMETI Lívia Cléa Viana Coelho",
+  "x": "Escola Municipal Luiz de Souza"
+ },
+ {
+  "d": "2026-06",
+  "t": "unidade",
+  "n": "Emiliane da Silva Torres Sobreira",
+  "u": "EMETI Rubem Amorim Araújo",
+  "x": "Escola Municipal Professora Zélia Matias"
+ },
+ {
+  "d": "2026-06",
+  "t": "unidade",
+  "n": "Djanilton Jose dos Santos Freire",
+  "u": "Escola Municipal Atanásio Gonzaga da Cruz",
+  "x": "EMETI Terra da Liberdade"
+ },
+ {
+  "d": "2026-06",
+  "t": "fora",
+  "n": "Cristiano Matos de Oliveira",
+  "u": "Escola Municipal Santo Antonio",
+  "x": "SEDUCE"
+ },
+ {
+  "d": "2026-05-15",
+  "t": "saida",
+  "n": "William Ricardo Borges",
+  "u": "EMETI Camila Branco de Almeida",
+  "x": ""
+ },
+ {
+  "d": "2026-02",
+  "t": "unidade",
+  "n": "Daniela Dias de Souza Freitas",
+  "u": "Escola Municipal Professora Luiza de Castro Ferreira e Silva",
+  "x": "SEDUCE"
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "William Ricardo Borges",
+  "u": "EMETI Camila Branco de Almeida",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Valeria Cristina de Souza Santos",
+  "u": "EMETI Lívia Cléa Viana Coelho",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Thiago Bruno Costa de Oliveira",
+  "u": "Escola Municipal Patrícia Duarte Ribeiro",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Sheylla Katianne da Silva Liberalino de Sa",
+  "u": "Escola Municipal José Ribeiro da Silva",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Rafael Lopes dos Santos",
+  "u": "Escola Municipal Professora Eliete Araújo de Souza",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Moizes Lino Lopes Filho",
+  "u": "EMETI Juarez Clemente Canejo",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Mirella Tatiane da Silva Mariano",
+  "u": "Escola Municipal Professora Laurita Coelho Leda Ferreira",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Michele de Souza Cardoso",
+  "u": "EMETI Professora Albertina Gomes da Cruz",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Mayana da Silva Castro",
+  "u": "EMETI São Domingos Sávio",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Mauricio Oliveira Carvalho",
+  "u": "EMETI Governador Miguel Arraes de Alencar",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Maria Aparecida da Silva Santos",
+  "u": "EMETI Ana Leopoldina dos Santos",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Maria Aparecida Queiroz da Silva",
+  "u": "EMETI Professor Anezio Leão",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Marcio Oliveira dos Santos",
+  "u": "EMETI Mãe Vitória",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Luciano Nascimento Ferreira",
+  "u": "Escola Municipal São José",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Leandro Pinheiro Matos",
+  "u": "EMETI Daniel Berg",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Kelly Cristina dos Santos Barbosa",
+  "u": "Escola Municipal Manoel Nunes Barbosa",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "José Ezequiel dos Santos",
+  "u": "Escola Municipal Bruna Negreiro Leite",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Joselma Raquel Siqueira Cavalcanti Biones",
+  "u": "Escola Municipal Laura Vicunã",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "afastado",
+  "n": "Joselma Raquel Siqueira Cavalcanti Biones",
+  "u": "Escola Municipal Laura Vicunã",
+  "x": "antes"
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Israel de Souza Ramos",
+  "u": "EMETI Paul Harris",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Iasmin Alves Monte Negro",
+  "u": "Escola Municipal Luiz de Souza",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Emiliane da Silva Torres Sobreira",
+  "u": "Escola Municipal Professora Zélia Matias",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Eduardo Queiroz Cavalcante",
+  "u": "Escola Municipal Luiz de Souza",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Ednaldo Pereira Silva Campos",
+  "u": "EMETI Inah Torres Moura",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Djanilton Jose dos Santos Freire",
+  "u": "EMETI Terra da Liberdade",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Dario Silva de Alencar",
+  "u": "Escola Municipal Professora Maria Luiza Barbosa",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Cristiano Matos de Oliveira",
+  "u": "Escola Municipal Santo Antonio",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Charlene de Souza Bomfim",
+  "u": "Escola Municipal José Martins de Deus",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Ana Cecilia Nunes da Silva",
+  "u": "EMETI José Fernandes Coelho",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Amauri Leite de Souza",
+  "u": "Escola Municipal Marechal Mascarenhas de Moraes",
+  "x": ""
+ },
+ {
+  "d": "2026-01",
+  "t": "base",
+  "n": "Alice Arcanja de Sousa Lucas",
+  "u": "Escola Municipal Estevão Rodrigues Coelho",
+  "x": ""
+ }
+]

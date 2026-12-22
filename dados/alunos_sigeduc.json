@@ -1,0 +1,2502 @@
+{
+ "baixado_em": "2026-12-21",
+ "escolas": [
+  {
+   "nome": "CENTRO MUNICIPAL DE EDUCACAO INFANTIL GABRIEL MOREIRA",
+   "endereco": "RAJADA - RUA GERCINO RODRIGUES DE AMORIM",
+   "alunos": null,
+   "professores": null,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA ALBERTO JOSE GRAJAU",
+   "endereco": "JOAO DE DEUS - Avenida Antônio João Braz",
+   "alunos": 64,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA ALGODAO DOCE",
+   "endereco": "ANTONIO CASSIMIRO - RUA SETE",
+   "alunos": 71,
+   "professores": 4,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA ANASTACIO LUIZ ROSA",
+   "endereco": "ASSENTAMENTO AGUA VIVA 1 - RUA 03",
+   "alunos": 60,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA AQUARELA DAS LETRAS",
+   "endereco": "RIO CORRENTE - RUA DO TAMARINDO",
+   "alunos": 103,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA ARCO IRIS",
+   "endereco": "JARDIM SAO PAULO - RUA ADRIANO DE SOUZA SIQUEIRA",
+   "alunos": 59,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA BALAO MAGICO",
+   "endereco": "VILA NOVA - PSNC NM-07 - RUA 13",
+   "alunos": 66,
+   "professores": 4,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA BENEDITO BARBOSA DOS SANTOS",
+   "endereco": "VILA - KM-22 - PROJETO MARIA TEREZA",
+   "alunos": 77,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CAMINHO DO SABER",
+   "endereco": "RIO CLARO - AVENIDA 02",
+   "alunos": 62,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CANTINHO DA FELICIDADE",
+   "endereco": "ANTONIO CASSIMIRO - Rua Antônio Firmino da Silva",
+   "alunos": 74,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CANTINHO DO SABER",
+   "endereco": "AGROVILA ROCADO - RUA B, AGROVILA DO ROCADO",
+   "alunos": 60,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CANTINHO MARIA LINS",
+   "endereco": "IZACOLANDIA - RUA DA AESA",
+   "alunos": 94,
+   "professores": 8,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CARMINA PEREIRA BRINGEL DA SILVA",
+   "endereco": "PSNC NM-10 - RUA K",
+   "alunos": 70,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CARROSSEL ENCANTADO",
+   "endereco": "VILA EDUARDO - RUA GETÚLIO VARGAS",
+   "alunos": 73,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CASINHA DO BRINCAR",
+   "endereco": "FERNANDO IDALINO BEZERRA - RUA CABO VICENTE FAUSTO SILVA",
+   "alunos": 74,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CASTELO DOS SONHOS",
+   "endereco": "PSNC C2 - RUA E",
+   "alunos": 65,
+   "professores": 4,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CICERA MARIA DA SILVA",
+   "endereco": "PEDRO RAIMUNDO - RUA MANOEL SALDANHA BRAGA",
+   "alunos": 70,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CIRANDA DO SABER",
+   "endereco": "LOTEAMENTO RECIFE - RUA CICERO BARBOSA LEAL",
+   "alunos": 63,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CLARA MARIA DA CONCEICAO",
+   "endereco": "PEDRA LINDA - RUA DO ANGICO",
+   "alunos": 102,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CLAUDIANA BARBOSA DE SOUZA",
+   "endereco": "PSNC NM-07 - VILA CENTRO DE SERVICO - PROJETO SENADOR NILO COELHO",
+   "alunos": 90,
+   "professores": 11,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CONVIVER E CRESCER",
+   "endereco": "JATOBA - RUA 42",
+   "alunos": 85,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CREUZA RODRIGUES ALVES",
+   "endereco": "AGROVILA MASSANGANO - RUA A",
+   "alunos": 66,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CRIANCA ESPERANCA",
+   "endereco": "PSNC NM-09 - RUA F",
+   "alunos": 120,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA CRIANCAS EM ACAO",
+   "endereco": "JOAO DE DEUS - RUA TEREZINHA CAMPOS",
+   "alunos": 147,
+   "professores": 10,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA DOCE ALEGRIA",
+   "endereco": "VILA EULALIA - Avenida Eulália",
+   "alunos": 123,
+   "professores": 8,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA DONA DUZINHA",
+   "endereco": "CENTRO - Rua Bahia",
+   "alunos": 65,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA ESPACO BAMBOLE",
+   "endereco": "PSNC NM-02 - RUA M",
+   "alunos": 80,
+   "professores": 4,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA ESPACO BRINGEL",
+   "endereco": "PSNC NM-10 - RUA L",
+   "alunos": 145,
+   "professores": 11,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA ESTRELA MAIOR",
+   "endereco": "PALHINHAS - RUA RIACHUELO",
+   "alunos": 75,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA ESTRELAS BRILHANTES",
+   "endereco": "OURO PRETO - RUA EVALDO BRAGA",
+   "alunos": 76,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA ESTRELINHAS DO SABER",
+   "endereco": "PEDRO RAIMUNDO - Rua Oito",
+   "alunos": 60,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA EUGENIA FERREIRA SIQUEIRA",
+   "endereco": "PSNC NM-05 - RUA E QUADRA G",
+   "alunos": 81,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 e 2"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA EURANIVA DO NASCIMENTO",
+   "endereco": "PSNC NM-01 - RUA B,",
+   "alunos": 80,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA FABIO NOGUEIRA",
+   "endereco": "ASSENTAMENTO JOSE RAMOS - RUA 03",
+   "alunos": 60,
+   "professores": 4,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA FLOR DE LIZ",
+   "endereco": "COHAB SAO FRANCISCO - RUA NITEROI",
+   "alunos": 76,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA FLORESCER",
+   "endereco": "COHAB MASSANGANO - RUA RUBEM AMORIM ARAÚJO",
+   "alunos": 62,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA GABRIEL BARBOSA DA SILVA",
+   "endereco": "JOSE E MARIA - RUA RIO IPOJUCA",
+   "alunos": 114,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA INGRID E GABRIEL",
+   "endereco": "PSNC NM-04 - RUA B",
+   "alunos": 109,
+   "professores": 12,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA ISABEL MARIANO",
+   "endereco": "SAO GONCALO - RUA 41",
+   "alunos": 69,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA ITALO RAFAEL PEREIRA DE MOURA",
+   "endereco": "PSNC C3 - RUA E",
+   "alunos": 60,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA JARDIM DA INFANCIA",
+   "endereco": "JARDIM SAO PAULO - RUA 11",
+   "alunos": 81,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA JARDIM DA PRIMAVERA",
+   "endereco": "PSNC NM-03 - RUA B",
+   "alunos": 115,
+   "professores": 10,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA JARDIM DOS SONHOS",
+   "endereco": "SERROTE DO URUBU - RUA A",
+   "alunos": 76,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA JESUS PEQUENINO",
+   "endereco": "JARDIM PETROPOLIS - RUA DEZESSETE",
+   "alunos": 191,
+   "professores": 14,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA JOANA ANTONIA DA SILVA",
+   "endereco": "PSNC NM-06 - Rua C",
+   "alunos": 144,
+   "professores": 15,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA JOANA LEITE EUDAMIDAS DO NASCIMENTO",
+   "endereco": "PROJETO MARIA TEREZA - KM-25 - AVENIDA BRASIL",
+   "alunos": 154,
+   "professores": 12,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA JOAO MIGUEL RIBEIRO NUNES",
+   "endereco": "SAO GONCALO - RUA FRANCISCO INACIO SILVA",
+   "alunos": 78,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA JOSE MACEDO DE SOUZA",
+   "endereco": "KM 25 - KM 25",
+   "alunos": 35,
+   "professores": 4,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA JOSEFA GREGORIO MARTINIANO",
+   "endereco": "PSNC NM-08 - RUA C",
+   "alunos": 93,
+   "professores": 9,
+   "etapas": {
+    "CRECHE": "Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA JUDITE MARIA DOS SANTOS",
+   "endereco": "COSME E DAMIAO - RUA IGNES MARQUES DE SOUZA",
+   "alunos": 106,
+   "professores": 10,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA LAR CRIANCA FELIZ",
+   "endereco": "PSNC NM-11 - RUA E",
+   "alunos": 120,
+   "professores": 10,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA LAR SAO TIAGO",
+   "endereco": "GERCINO COELHO - RUA BARAO DA BOA VISTA",
+   "alunos": 69,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA LEONCIO AVELINO ALVES",
+   "endereco": "JARDIM MARAVILHA - RUA JOSE CARLOS BRAGA",
+   "alunos": 108,
+   "professores": 8,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA LUIZ SATURNINO DE LIMA",
+   "endereco": "PEDRA LINDA - RUA CAMPO ALEGRE",
+   "alunos": 74,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA MARIA ANTONIA",
+   "endereco": "JARDIM AMAZONAS - RUA RAIMUNDO FELIPAO",
+   "alunos": 82,
+   "professores": 8,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA MARIA DE LOURDES ALVES DE LIMA",
+   "endereco": "MANDACARU - AVENIDA UM",
+   "alunos": 82,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA MARIA DO SOCORRO GRANJA",
+   "endereco": "AREIA BRANCA - Rua Cabo Cobrinha",
+   "alunos": 159,
+   "professores": 11,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA MARIA GOMES COSTA",
+   "endereco": "SAO GONCALO - RUA 07",
+   "alunos": 83,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA MARIA GORETE DE SA ALMEIDA",
+   "endereco": "PSNC NM-09 - Área Rural",
+   "alunos": 41,
+   "professores": 3,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA MARIA LUCIA DIOGO",
+   "endereco": "ILHA DO MASSANGANO - ILHA DO MASSANGANO",
+   "alunos": 56,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA MARIA LUISA NOGUEIRA FERREIRA DA SILVA",
+   "endereco": "TAPERA - AVENIDA PRINCIPAL",
+   "alunos": 85,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA MARIANA VITORIA",
+   "endereco": "SAO GONCALO - Rua da Jaca",
+   "alunos": 73,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA MUNDO ENCANTADO",
+   "endereco": "PSNC NM-07 - RUA A",
+   "alunos": 63,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA MUNDO FELIZ",
+   "endereco": "JARDIM AMAZONAS - RUA CIRA COELHO NUNES",
+   "alunos": 68,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA NOSSA SENHORA MARIA AUXILIADORA",
+   "endereco": "AREIA BRANCA - Rua dos Sorrisos",
+   "alunos": 71,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA NOSSO LAR",
+   "endereco": "HENRIQUE LEITE - RUA BOSSA TROPICAL",
+   "alunos": 97,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA PASSO FIRME",
+   "endereco": "VILA DEBORA - RUA MAGNO GOMES CERQUEIRA",
+   "alunos": 69,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA PEDACINHO DO CEU",
+   "endereco": "COHAB MASSANGANO - RUA INACIO ANTONIO DA SILVA",
+   "alunos": 60,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA PEQUENO SAMUEL",
+   "endereco": "PEDRA LINDA - RUA DO ANGICO",
+   "alunos": 104,
+   "professores": 10,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA PEQUENOS APRENDIZES",
+   "endereco": "SAO GONCALO - RUA 16",
+   "alunos": 65,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA PEQUENOS E BRILHANTES",
+   "endereco": "NOVA DESCOBERTA - RUA TANCREDO NEVES",
+   "alunos": 174,
+   "professores": 11,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA PEQUENOS EXPLORADORES",
+   "endereco": "VILA APARECIDA - QUADRA F",
+   "alunos": 44,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA PINGO DE SABEDORIA",
+   "endereco": "DOM AVELAR - AVENIDA DO SENTIMENTO",
+   "alunos": 177,
+   "professores": 14,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA PRIMEIROS PASSOS",
+   "endereco": "PROJETO MARIA TEREZA - KM-25 - Rua Quatro",
+   "alunos": 61,
+   "professores": 4,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA PROFESSORA ISABEL CRISTINA DE OLIVEIRA",
+   "endereco": "DOM AVELAR - Rua Messias Bezerra de Carvalho",
+   "alunos": 74,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA PROFESSORA MARILIA DE CASTRO MACEDO CONSTANTINO",
+   "endereco": "ALTO DO COCAR - 5º ALTO ANA CLAUDIA DE SOUZA REIS",
+   "alunos": 62,
+   "professores": 4,
+   "etapas": {
+    "CRECHE": "Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA RAIO DE LUZ",
+   "endereco": "LOTEAMENTO RECIFE - RUA WILSON CAVALCANTI",
+   "alunos": 71,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA RECANTO FELIZ",
+   "endereco": "SANTA LUZIA - RUA 5",
+   "alunos": 143,
+   "professores": 11,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA REINO ENCANTADO",
+   "endereco": "VILA EULALIA - RUA 44 PARAISO",
+   "alunos": 90,
+   "professores": 9,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA SANTA CATARINA DE LABOURE",
+   "endereco": "JOSE E MARIA - RUA RIO TIETE",
+   "alunos": 71,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA SANTA LUISA DE MARILLAC",
+   "endereco": "JOSE E MARIA - RUA ASA BRANCA",
+   "alunos": 75,
+   "professores": 4,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA SANTA TEREZINHA DO MENINO JESUS",
+   "endereco": "SITIO SAO JOAO - AGROVILA SITIO SAO JOAO",
+   "alunos": 53,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA SEMEANDO O SABER",
+   "endereco": "PSNC NM-08 - RUA 06",
+   "alunos": 47,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA SONHO DE CRIANCA",
+   "endereco": "MANDACARU - RUA 02",
+   "alunos": 185,
+   "professores": 14,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA SONHO MEU",
+   "endereco": "ASSENTAMENTO MANSUETO DE LAVOR - RUA 01",
+   "alunos": 54,
+   "professores": 4,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA TIA COTINHA",
+   "endereco": "PONTA DA SERRA - RUA PONTA DA SERRA",
+   "alunos": 59,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA TIO JOAQUIM",
+   "endereco": "PEDRA LINDA - RUA LIRIO VERDE",
+   "alunos": 62,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA TURMA DA FANTASIA",
+   "endereco": "JARDIM AMAZONAS - RUA DIONISIO DE SOUZA BARBOSA",
+   "alunos": 108,
+   "professores": 13,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA TURMINHA DA ALEGRIA",
+   "endereco": "JOAO DE DEUS - RUA 45",
+   "alunos": 191,
+   "professores": 20,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA UNIVERSO DAS CORES",
+   "endereco": "TERRA DO SUL - RUA SETE",
+   "alunos": 74,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA VO ENGRACIA",
+   "endereco": "CENTRO - Travessa São Francisco",
+   "alunos": 56,
+   "professores": 4,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA VOVO GERMANO BEZERRA",
+   "endereco": "PSNC NM-04 - Rua F",
+   "alunos": 139,
+   "professores": 13,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "CRECHE NOSSA INFANCIA VOVO LIRA",
+   "endereco": "ANTONIO CASSIMIRO - Rua Resedá",
+   "alunos": 96,
+   "professores": 8,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS DEPUTADO HONORIO ROCHA",
+   "endereco": "DOM AVELAR - Rua da Água Marinha",
+   "alunos": 103,
+   "professores": 10,
+   "etapas": {
+    "CRECHE": "Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS DIVA MARIA DE ARAUJO",
+   "endereco": "PSNC NM-10 - Área Rural",
+   "alunos": 265,
+   "professores": 18,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS DOM IDILIO JOSE SOARES",
+   "endereco": "CENTRO - RUA CASTRO ALVES",
+   "alunos": 85,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS DR WASHINGTON BARROS",
+   "endereco": "AREIA BRANCA - RUA DAS ROSAS",
+   "alunos": 161,
+   "professores": 13,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS EDILSON DE SOUZA ALVES",
+   "endereco": "PSNC NM-01 - RUA A",
+   "alunos": 191,
+   "professores": 13,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS GABRIEL MOREIRA",
+   "endereco": "RAJADA - RUA GERCINO RODRIGUES DE AMORIM",
+   "alunos": 163,
+   "professores": 13,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS IZANICE NASCIMENTO SANTOS SOL POSTO",
+   "endereco": "JARDIM PETROPOLIS - AVENIDA PROJETADA 05 SN",
+   "alunos": 200,
+   "professores": 16,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS JOANA LIMA",
+   "endereco": "FERNANDO IDALINO BEZERRA - AVENIDA MARIETA AMORIM",
+   "alunos": 205,
+   "professores": 12,
+   "etapas": {
+    "CRECHE": "Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS JOSE ANTONIO DA SILVA",
+   "endereco": "PROJETO MARIA TEREZA - C21 - VILA ÁREA 21",
+   "alunos": 82,
+   "professores": 8,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS JOSEFA PEREIRA DA COSTA FERREIRA",
+   "endereco": "PORTAL DA CIDADE - Rua Rock",
+   "alunos": 175,
+   "professores": 13,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS MANOEL RODRIGUES DOS SANTOS - IRMAO MANO",
+   "endereco": "NOVA PETROLINA - RUA TELMA LUCIA ARAÚJO SOUZA, S/Nº",
+   "alunos": 201,
+   "professores": 16,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS REGINA LUCIA AMORIM DURANDO",
+   "endereco": "COHAB SAO FRANCISCO - Rua Coruja Buraqueira",
+   "alunos": 150,
+   "professores": 13,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS ROSICLEIDE DE SOUZA SILVA",
+   "endereco": "PSNC NM-08 - PSNC-N8",
+   "alunos": 176,
+   "professores": 13,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS RUI AMORIM",
+   "endereco": "HENRIQUE LEITE - RUA SÉTIMO CÉU, S/Nº",
+   "alunos": 103,
+   "professores": 10,
+   "etapas": {
+    "CRECHE": "Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS THASSIO RANGEL PEREIRA LIMA",
+   "endereco": "TAPERA - Avenida Principal",
+   "alunos": 136,
+   "professores": 12,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA MAIS TIA DULCINEIA",
+   "endereco": "PALHINHAS - RUA CONSELHEIRO ROSA E SILVA",
+   "alunos": 143,
+   "professores": 12,
+   "etapas": {
+    "CRECHE": "Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "UNIFICADA": "Grupo 3 e grupo 4"
+   }
+  },
+  {
+   "nome": "EMEITI NOSSA INFANCIA NOVA COLINAS DO RIO",
+   "endereco": "COLINAS DO RIO - DESCONHECIDO",
+   "alunos": null,
+   "professores": null,
+   "etapas": {}
+  },
+  {
+   "nome": "ESCOLA DOMINGO SAVIO - APAE",
+   "endereco": "CENTRO - RUA VASCO DA GAMA",
+   "alunos": 190,
+   "professores": 18,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupo 5",
+    "ANOS INICIAIS": "1º ao 4º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase",
+    "EJA - ANOS FINAIS": "4ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MADRE TEREZA DE SALDANHA",
+   "endereco": "VILA DEBORA - RUA MADRE TEREZA DE SALDANHA",
+   "alunos": null,
+   "professores": null,
+   "etapas": {
+    "CRECHE": "Grupo 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL 21 DE SETEMBRO",
+   "endereco": "JOSE E MARIA - AV. FRANCISCO COELHO AMORIM",
+   "alunos": 430,
+   "professores": 25,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL ANA LEOPOLDINA DOS SANTOS",
+   "endereco": "SAO GONCALO - RUA OITO",
+   "alunos": null,
+   "professores": null,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 4º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL ARIANO SUASSUNA",
+   "endereco": "COHAB VI - RUA NOSSA SENHORA DAS GROTAS",
+   "alunos": 418,
+   "professores": 21,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL ATANASIO GONZAGA DA CRUZ",
+   "endereco": "PSNC NM-09 - RUA E",
+   "alunos": 485,
+   "professores": 21,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL BRUNA NEGREIRO LEITE",
+   "endereco": "PSNC NM-07 - RUA B",
+   "alunos": 540,
+   "professores": 25,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL CASA AZUL",
+   "endereco": "VILA EDUARDO - AVENIDA DA INTEGRAÇÃO DEPUTADO GERALDO COELHO",
+   "alunos": 20,
+   "professores": 8,
+   "etapas": {
+    "ANOS INICIAIS": "2º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano",
+    "MULTIETAPA": "Grupo 4, Grupo 5 e 1º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL ANA LEOPOLDINA DOS SANTOS",
+   "endereco": "PORTAL DA CIDADE - RUA DO BOLERO",
+   "alunos": 361,
+   "professores": 26,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL CAMILA BRANCO DE ALMEIDA",
+   "endereco": "VILA APARECIDA - RUA E",
+   "alunos": 107,
+   "professores": 8,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL DANIEL BERG",
+   "endereco": "ASSENTAMENTO AGUA VIVA 1 - ASSENTAMENTO AGUA VIVA I",
+   "alunos": 133,
+   "professores": 9,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL FELIX MANOEL DOS SANTOS",
+   "endereco": "TAPERA - Avenida Principal",
+   "alunos": 317,
+   "professores": 19,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL GOVERNADOR MIGUEL ARRAES DE ALENCAR",
+   "endereco": "HENRIQUE LEITE - Rua Sétimo Céu",
+   "alunos": 298,
+   "professores": 20,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL INAH TORRES MOURA",
+   "endereco": "NOVA PETROLINA - RUA TELMA LUCIA ARAÚJO SOUZA, S/Nº",
+   "alunos": 349,
+   "professores": 27,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL JOSE FERNANDES COELHO",
+   "endereco": "AGROVILA ROCADO - VILA DO ROCADO",
+   "alunos": 168,
+   "professores": 12,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL JUAREZ CLEMENTE CANEJO",
+   "endereco": "VILA EDUARDO - AVENIDA MONSENHOR ANGELO SAMPAIO",
+   "alunos": 358,
+   "professores": 29,
+   "etapas": {
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL LIVIA CLEA VIANA COELHO",
+   "endereco": "ANTONIO CASSIMIRO - AVENIDA DAS NAÇÕES FERNANDO FARIAS",
+   "alunos": 449,
+   "professores": 27,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL MAE VITORIA",
+   "endereco": "JATOBA - AV. JATOBA",
+   "alunos": 201,
+   "professores": 20,
+   "etapas": {
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL MONSENHOR BERNARDINO",
+   "endereco": "VILA EULALIA - RUA SANTO ANDRE",
+   "alunos": 364,
+   "professores": 20,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL PAUL HARRIS",
+   "endereco": "GERCINO COELHO - AVENIDA CORONEL ANTONIO HONORATO VIANA",
+   "alunos": 176,
+   "professores": 14,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL PROFESSOR ANEZIO LEAO",
+   "endereco": "VILA EDUARDO - RUA JOSE DO PATROCINIO",
+   "alunos": 375,
+   "professores": 25,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL PROFESSORA ALBERTINA GOMES DA CRUZ",
+   "endereco": "JARDIM GUARARAPES - RUA 04",
+   "alunos": 153,
+   "professores": 14,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL PROFESSORA ANA PATRICIA DA CONCEICAO",
+   "endereco": "PEDRINHAS - PEDRINHAS",
+   "alunos": 148,
+   "professores": 7,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL PROFESSORA YOLANDA MARIA ALMEIDA DA SILVA",
+   "endereco": "JOAO DE DEUS - RUA SIBIPIRUNA, LOTEAMENTO NOVA VIDA I SN",
+   "alunos": 358,
+   "professores": 23,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL RUBEM AMORIM ARAUJO",
+   "endereco": "SAO JOSE - CONSTELACAO TRIANGULO ASTRAL",
+   "alunos": 231,
+   "professores": 14,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL SAO DOMINGOS SAVIO",
+   "endereco": "GERCINO COELHO - RUA BARAO DA BOA VISTA",
+   "alunos": 231,
+   "professores": 17,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DE EDUCACAO EM TEMPO INTEGRAL TERRA DA LIBERDADE",
+   "endereco": "ASSENTAMENTO TERRA DA LIBERDADE - BR 407 / KM 111",
+   "alunos": 160,
+   "professores": 9,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DOM ANTONIO MALAN",
+   "endereco": "SITIO LAJEDO - AREA RURAL",
+   "alunos": 234,
+   "professores": 13,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL DR JOSE ARAUJO DE SOUZA",
+   "endereco": "SITIO RIO JARDIM - SITIO RIO JARDIM",
+   "alunos": 200,
+   "professores": 13,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL EDIVALDO JOSE DE ARAUJO",
+   "endereco": "AREA 19 - KM-25 - R-19 , PROJETO DE IRRIGAÇÃO MARIA TEREZA -KM-25.",
+   "alunos": 182,
+   "professores": 9,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL EDUARDO CAMPOS",
+   "endereco": "SAO GONCALO - RUA 29",
+   "alunos": 410,
+   "professores": 16,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "8º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL EDUARDO SOUZA",
+   "endereco": "URUAS - POVOADO DE URUAS",
+   "alunos": 399,
+   "professores": 20,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL ESTEVAO RODRIGUES COELHO",
+   "endereco": "SETOR RAJADA - RUA EDUARDO NUNES DE SOUZA",
+   "alunos": 225,
+   "professores": 12,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL FELIX MANOEL DOS SANTOS",
+   "endereco": "TAPERA - POVOADO DE TAPERA",
+   "alunos": null,
+   "professores": 1,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL FRANCISCO JOAQUIM DE SOUZA",
+   "endereco": "SETOR RAJADA - SITIO ESTRELA",
+   "alunos": 38,
+   "professores": 5,
+   "etapas": {
+    "CRECHE": "Grupo 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "UNIFICADA": "Grupo 3, Grupo 4 e grupo 5"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL FRANCISCO RODRIGUES SANTANA",
+   "endereco": "PEDRINHAS - AREA RURAL AV PRINCIPAL",
+   "alunos": 114,
+   "professores": 13,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL GUIDO ALVES CARDOSO",
+   "endereco": "IZACOLANDIA - RUA TOM JOBIM",
+   "alunos": 263,
+   "professores": 14,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL HILARIO RODRIGUES DA COSTA",
+   "endereco": "BAIXA ALEGRE - POVOADO DE BAIXA ALEGRE",
+   "alunos": 33,
+   "professores": 4,
+   "etapas": {
+    "CRECHE": "Grupo 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "UNIFICADA": "Grupo 3, Grupo 4 e grupo 5"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL IRMA MARIA EURIDICE DOURADO",
+   "endereco": "GERCINO COELHO - AVENIDA DA INTEGRACAO",
+   "alunos": null,
+   "professores": null,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ano, 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL JACOB FERREIRA",
+   "endereco": "COSME E DAMIAO - AVENIDA 13",
+   "alunos": 860,
+   "professores": 40,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase",
+    "EJA - ANOS FINAIS": "3ª e 4ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL JECONIAS JOSE DOS SANTOS",
+   "endereco": "OURO PRETO - RUA 10",
+   "alunos": 370,
+   "professores": 14,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL JOAO BATISTA DOS SANTOS",
+   "endereco": "SAO GONCALO - RUA EMILIA ISABEL DE SOUZA",
+   "alunos": 726,
+   "professores": 35,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL JOAO FERREIRA GOMES",
+   "endereco": "SITIO SATISFEITO - SITIO SATISFEITO I",
+   "alunos": 85,
+   "professores": 13,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL JOAO NETO",
+   "endereco": "VILA CAROA - VILA CAROA",
+   "alunos": 46,
+   "professores": 3,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL JOAO NUNES",
+   "endereco": "KM 25 - RUA PROJETADA",
+   "alunos": 571,
+   "professores": 24,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL JOAO RODRIGUES DE MACEDO",
+   "endereco": "CRISTALIA - CRISTALIA",
+   "alunos": 96,
+   "professores": 12,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL JOAQUIM FRANCISCO DA COSTA",
+   "endereco": "PONTA DA SERRA - POVOADO PONTA DA SERRA",
+   "alunos": 332,
+   "professores": 18,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL JOSE CICERO DE AMORIM",
+   "endereco": "SETOR RAJADA - RUA MARIA COELHO",
+   "alunos": 308,
+   "professores": 23,
+   "etapas": {
+    "ANOS FINAIS": "6º ao 9º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase",
+    "EJA - ANOS FINAIS": "3ª e 4ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL JOSE ESMERINDO RIBEIRO",
+   "endereco": "PROJETO MARIA TEREZA - KM-25 - AV. PRINCIPAL",
+   "alunos": 950,
+   "professores": 51,
+   "etapas": {
+    "ANOS INICIAIS": "4º e 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase",
+    "EJA - ANOS FINAIS": "3ª e 4ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL JOSE MARTINS DE DEUS",
+   "endereco": "PAU FERRO - POVOADO DE PAU FERRO",
+   "alunos": 168,
+   "professores": 14,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL JOSE NUNES DE SANTANA",
+   "endereco": "NOVA DESCOBERTA - RUA JOSE NUNES DE SANTANA - POVOADO DE NOVA DESCOBERTA",
+   "alunos": 402,
+   "professores": 26,
+   "etapas": {
+    "ANOS FINAIS": "6º ao 9º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase",
+    "EJA - ANOS FINAIS": "3ª e 4ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL JOSE RIBEIRO DA SILVA",
+   "endereco": "NOVA DESCOBERTA - RUA B NOVA DESCOBERTA",
+   "alunos": 505,
+   "professores": 18,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL JOSEFA IZABEL SENA",
+   "endereco": "PSNC NM-01 - RUA B",
+   "alunos": 510,
+   "professores": 17,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL JULIA ELISA COELHO",
+   "endereco": "ALTO DO COCAR - RUA 22",
+   "alunos": 949,
+   "professores": 40,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL LAURA VICUNA",
+   "endereco": "GERCINO COELHO - RUA PESSOA DE MELO",
+   "alunos": 402,
+   "professores": 18,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL LUIZ DE SOUZA",
+   "endereco": "POVOADO SERROTE DO URUBU - SERROTE DO URUBU- AREA RURAL",
+   "alunos": 557,
+   "professores": 34,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase",
+    "EJA - ANOS FINAIS": "3ª e 4ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL LUIZ RODRIGUES DE ARAUJO",
+   "endereco": "SANTA LUZIA - RUA TRANQUILINO DE SOUZA ATAYDE",
+   "alunos": 1013,
+   "professores": 35,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase",
+    "EJA - ANOS FINAIS": "3ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL MAE VITORIA",
+   "endereco": "JATOBA - AV. JATOBA",
+   "alunos": null,
+   "professores": null,
+   "etapas": {
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL MANOEL ALVES NOGUEIRA",
+   "endereco": "PSNC NM-04 - RUA B",
+   "alunos": 671,
+   "professores": 25,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupo 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL MANOEL JANUARIO RODRIGUES",
+   "endereco": "SETOR RAJADA - SITIO BARRA FRANCA",
+   "alunos": 51,
+   "professores": 5,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL MANOEL NUNES BARBOSA",
+   "endereco": "ZONA RURAL - POCO DA CRUZ",
+   "alunos": 273,
+   "professores": 13,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL MANSUETO DE LAVOR",
+   "endereco": "ASSENTAMENTO MANSUETO DE LAVOR - ASSENTAMENTO MANSUETO DE LAVOR",
+   "alunos": 61,
+   "professores": 4,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL MARECHAL MASCARENHAS DE MORAES",
+   "endereco": "TOPAZIO - RUA FRUTOS DA TERRA",
+   "alunos": 456,
+   "professores": 25,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL MARECHAL RONDON",
+   "endereco": "AREA 24 - R4 - PROJETO MARIA TEREZA",
+   "alunos": 198,
+   "professores": 8,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupo 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL MARIA CLARA MACHADO",
+   "endereco": "PSNC NM-08 - RUA - C",
+   "alunos": 412,
+   "professores": 18,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL MARIA DAS GRACAS DE SOUZA",
+   "endereco": "IZACOLANDIA - ASSENTAMENTO SAO FRANCISCO",
+   "alunos": 51,
+   "professores": 5,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL MARIA SOLEDADE ALVES",
+   "endereco": "JOAO DE DEUS - AV. TEREZINHA CAMPOS",
+   "alunos": 570,
+   "professores": 26,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL MOISES BARRETO DOS SANTOS",
+   "endereco": "AGROVILA MASSANGANO - AGROVILA MASSANGANO",
+   "alunos": 585,
+   "professores": 39,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL MONSENHOR ANGELO SAMPAIO",
+   "endereco": "BOM JARDIM - POVOADO DE BOM JARDIM",
+   "alunos": 45,
+   "professores": 3,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "MULTIETAPA": "Pré 1, Pré 2 e 1º ano, 2º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL NELI MARIA SANTANA",
+   "endereco": "PSNC NM-03 - TRAVESSA DA RUA B",
+   "alunos": 399,
+   "professores": 16,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL NOSSA SENHORA APARECIDA",
+   "endereco": "CAITITU - AV. JONAS RODRIGUES",
+   "alunos": 166,
+   "professores": 13,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano",
+    "UNIFICADA": "Grupo 3 e grupo 4"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL NOSSA SENHORA DAS GRACAS",
+   "endereco": "PROJETO BEBEDOURO - RUA PROJETO DE IRRIGACAO DE BEBEDOURO II",
+   "alunos": 157,
+   "professores": 9,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL NOSSA SENHORA RAINHA DOS ANJOS CAIC",
+   "endereco": "COHAB MASSANGANO - RUA 16",
+   "alunos": 1401,
+   "professores": 63,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase",
+    "EJA - ANOS FINAIS": "3ª e 4ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL OLAVO BILAC",
+   "endereco": "ATALHO - AV. PRINCIPAL",
+   "alunos": 121,
+   "professores": 10,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL OSORIO LEONIDAS DE SIQUEIRA",
+   "endereco": "VILA NOVA - PSNC NM-05 - QUADRA F",
+   "alunos": 723,
+   "professores": 27,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PATRICIA DUARTE RIBEIRO",
+   "endereco": "PSNC C3 - NUCLEO HABITACIONAL, S/N - PROJETO SENADOR NILO COELHO",
+   "alunos": 144,
+   "professores": 9,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PAULO FREIRE",
+   "endereco": "SAO GONCALO - RUA 54",
+   "alunos": 709,
+   "professores": 44,
+   "etapas": {
+    "ANOS FINAIS": "6º ao 9º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase",
+    "EJA - ANOS FINAIS": "3ª e 4ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSOR JOSE JOAQUIM",
+   "endereco": "JOSE E MARIA - AV. FRANCISCO COELHO AMORIM",
+   "alunos": 752,
+   "professores": 25,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSOR NICOLAU BOSCARDIN",
+   "endereco": "FERNANDO IDALINO BEZERRA - RUA SOLDADO JOSE MARIA RIBEIRO",
+   "alunos": 540,
+   "professores": 38,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase",
+    "EJA - ANOS FINAIS": "3ª e 4ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSOR RICARDO RODRIGUES DE MIRANDA",
+   "endereco": "- AREA RURAL",
+   "alunos": 90,
+   "professores": 13,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSOR WALTER GIL",
+   "endereco": "MANDACARU - RUA 10",
+   "alunos": 555,
+   "professores": 20,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSORA ANETE ROLIM DE ALBUQUERQUE GOMES",
+   "endereco": "PEDRA LINDA - AVENIDA AVELINO DOS SANTOS",
+   "alunos": 1094,
+   "professores": 63,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSORA BARBARA MARIA RIBEIRO NETA SANTANA",
+   "endereco": "COHAB V - RUA SETENTA E QUATRO",
+   "alunos": 145,
+   "professores": 9,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSORA ELIETE ARAUJO DE SOUZA",
+   "endereco": "CENTRO - AV.PARQUE MUNICIPAL JOSEFA COELHO",
+   "alunos": 972,
+   "professores": 58,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSORA LAURITA COELHO LEDA FERREIRA",
+   "endereco": "VILA MARCELA - RUA 10",
+   "alunos": 714,
+   "professores": 29,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSORA LUCIA MOREIRA DE LIMA SOUZA",
+   "endereco": "IZACOLANDIA - RUA DA CAIXA D'AGUA",
+   "alunos": 306,
+   "professores": 14,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSORA LUIZA DE CASTRO FERREIRA E SILVA",
+   "endereco": "JOAO DE DEUS - RUA MARIA LUZIA DE ARAUJO GOMES CABRAL",
+   "alunos": 1016,
+   "professores": 39,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSORA MARIA ELZA MACEDO QUEIROZ",
+   "endereco": "HENRIQUE LEITE - RUA DOZE",
+   "alunos": 304,
+   "professores": 13,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupo 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSORA MARIA LUIZA BARBOSA",
+   "endereco": "PSNC NM-10 - RUA A",
+   "alunos": 606,
+   "professores": 19,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSORA MARIA ODETE SAMPAIO GOMES",
+   "endereco": "JARDIM SAO PAULO - RUA ONZE",
+   "alunos": 290,
+   "professores": 9,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSORA MAROQUINHA",
+   "endereco": "AREIA BRANCA - AV. MONSENHOR ANGELO SAMPAIO",
+   "alunos": 748,
+   "professores": 33,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSORA SIRLANEA ALVES MARTINS",
+   "endereco": "RIO CORRENTE - RUA DO ABACATE",
+   "alunos": 273,
+   "professores": 16,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL PROFESSORA ZELIA MATIAS",
+   "endereco": "JARDIM AMAZONAS - AVENIDA DOS TROPEIROS",
+   "alunos": 459,
+   "professores": 20,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL RICARDINA FERREIRA DA SILVA",
+   "endereco": "PSNC NM-11 - RUA A",
+   "alunos": 420,
+   "professores": 20,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL RICARDO SOARES COELHO",
+   "endereco": "PSNC NM-06 - RUA L S/N",
+   "alunos": 550,
+   "professores": 24,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL SANTA TEREZINHA",
+   "endereco": "DOM AVELAR - RUA DA HARMONIA",
+   "alunos": 1660,
+   "professores": 64,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano",
+    "EJA - ANOS INICIAIS": "1ª e 2ª fase",
+    "EJA - ANOS FINAIS": "3ª e 4ª fase"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL SANTO ANTONIO",
+   "endereco": "ILHA DO MASSANGANO - ILHA DO MASSANGANO",
+   "alunos": 173,
+   "professores": 12,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL SAO JOSE",
+   "endereco": "PORTO DA ILHA - RUA SAO JOSE",
+   "alunos": 162,
+   "professores": 6,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL SENADOR JOSE COELHO",
+   "endereco": "PROJETO MARIA TEREZA - C21 - RUA 3",
+   "alunos": 127,
+   "professores": 5,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL TENENTE JESSE",
+   "endereco": "POVOADO DE SIMPATIA - POVOADO DE SIMPATIA",
+   "alunos": 25,
+   "professores": 3,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano",
+    "MULTIETAPA": "Grupo 5 e 1º ano, 2º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL THASSIO RANGEL PEREIRA LIMA",
+   "endereco": "TAPERA - AVENIDA PRINCIPAL",
+   "alunos": 198,
+   "professores": 12,
+   "etapas": {
+    "ANOS FINAIS": "6º ao 9º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA MUNICIPAL VALDEMAR BARBOSA SILVA",
+   "endereco": "AREA 20 - PROJETO MARIA TEREZA",
+   "alunos": 129,
+   "professores": 5,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "ESCOLA NOVA SAO GONCALO",
+   "endereco": "SAO GONCALO - RUA OITO",
+   "alunos": 645,
+   "professores": 33,
+   "etapas": {
+    "ANOS INICIAIS": "1º ao 5º ano"
+   }
+  },
+  {
+   "nome": "FACULDADE DE PETROLINA",
+   "endereco": "-",
+   "alunos": null,
+   "professores": null,
+   "etapas": {}
+  },
+  {
+   "nome": "NOSSA INFANCIA CAIC",
+   "endereco": "COHAB MASSANGANO - RUA 16",
+   "alunos": 213,
+   "professores": 14,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA CANTINHO DA CRIANCA",
+   "endereco": "IZACOLANDIA - RUA JOSE SILVESTRE",
+   "alunos": 270,
+   "professores": 17,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA DAVID FRANCISCO DOS SANTOS",
+   "endereco": "ASSENTAMENTO MANDACARU - RUA BEIJAR-FLOR ASSENTAMENTO MANDACARU",
+   "alunos": 109,
+   "professores": 10,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA DONA CINOBE",
+   "endereco": "LOTEAMENTO RECIFE - RUA 24",
+   "alunos": 136,
+   "professores": 9,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA DR CARDOSO DE SA",
+   "endereco": "JOSE E MARIA - TRAVESSA CRUZEIRO DO SUL",
+   "alunos": 375,
+   "professores": 20,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA DR CICERO LUZ",
+   "endereco": "JARDIM AMAZONAS - AV.DOS TROPEIROS",
+   "alunos": 232,
+   "professores": 15,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA DR EDVALDO SANTANA",
+   "endereco": "RESIDENCIAL POMARES - RUA 15 - VIA 06",
+   "alunos": 142,
+   "professores": 9,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA DR NESTOR CAVALCANTE",
+   "endereco": "VILA EDUARDO - RUA JOSE BATISTA DOS SANTOS",
+   "alunos": 325,
+   "professores": 20,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA EDITE BEZERRA",
+   "endereco": "ALTO DA BOA VISTA - RUA 24",
+   "alunos": 308,
+   "professores": 13,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA ERNESTINA SANTOS NUNES",
+   "endereco": "NOVA DESCOBERTA - Rua Principal",
+   "alunos": 201,
+   "professores": 11,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA ESMELINDA ROBERTA DE ARAUJO",
+   "endereco": "KM 25 - RUA TREZE",
+   "alunos": 275,
+   "professores": 15,
+   "etapas": {
+    "CRECHE": "Grupo 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA FAUSTA SIQUEIRA",
+   "endereco": "PSNC NM-02 - Rua A-19",
+   "alunos": 141,
+   "professores": 9,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5",
+    "ANOS INICIAIS": "1º e 2º ano"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA HILDETE LUSTOSA CANTARELLI CAVALCANTI",
+   "endereco": "PEDRA LINDA - Avenida Avelino dos Santos",
+   "alunos": 249,
+   "professores": 11,
+   "etapas": {
+    "CRECHE": "Grupo 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA HONORINA HELENA DA SILVA",
+   "endereco": "AREA 23 - KM-25 - AVENIDA PRINCIPAL",
+   "alunos": 170,
+   "professores": 15,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA IARA CRISTINA DOS SANTOS",
+   "endereco": "RESIDENCIAL BRASIL - RUA A",
+   "alunos": 167,
+   "professores": 13,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA IRMA DOURADO",
+   "endereco": "JARDIM SAO PAULO - Rua Quatorze",
+   "alunos": 244,
+   "professores": 13,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA IRMA VIANA",
+   "endereco": "ALTO DO COCAR - RUA 26",
+   "alunos": 140,
+   "professores": 8,
+   "etapas": {
+    "CRECHE": "Grupo 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA JOANA ISAIAS DE SOUZA - MAE JOANINHA",
+   "endereco": "URUAS - TRAVESSA MATERNIDADE",
+   "alunos": null,
+   "professores": null,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA JOAO DE DEUS",
+   "endereco": "JOAO DE DEUS - RUA OITO",
+   "alunos": 348,
+   "professores": 16,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA JOAO NUNES CORCINO",
+   "endereco": "PSNC NM-03 - RUA A",
+   "alunos": 192,
+   "professores": 13,
+   "etapas": {
+    "CRECHE": "Grupo 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA JOAO PAULO I",
+   "endereco": "JOAO DE DEUS - RUA 13",
+   "alunos": 373,
+   "professores": 18,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA JOAQUIM SEBASTIAO DE SOUZA",
+   "endereco": "VILA NOVA - PSNC NM-07 - RUA 09",
+   "alunos": 246,
+   "professores": 14,
+   "etapas": {
+    "CRECHE": "Grupo 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA JOSE ALMEIDA DA SILVA",
+   "endereco": "COSME E DAMIAO - AV. MARIA ALVES CAVALCANTE RAMOS",
+   "alunos": 220,
+   "professores": 14,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA MARIA ADNAIR DINIZ VIANA BARBOSA",
+   "endereco": "ANTONIO CASSIMIRO - RUA MAR BERING",
+   "alunos": 369,
+   "professores": 20,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA MARIA ANUNCIADA DE OLIVEIRA",
+   "endereco": "HENRIQUE LEITE - Avenida José Jared de Carvalho",
+   "alunos": 111,
+   "professores": 8,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA MARIA DE FATIMA OLIVEIRA VASCONCELOS",
+   "endereco": "VILA EULALIA - Rua Santo André",
+   "alunos": 219,
+   "professores": 20,
+   "etapas": {
+    "CRECHE": "Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA MARIA DE LOURDES OLIVEIRA DE ALMEIDA",
+   "endereco": "PROJETO BEBEDOURO - VILA NS2 ÁREA RURAL",
+   "alunos": 129,
+   "professores": 8,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA MARIA GORETE DA SILVA DE SOUZA",
+   "endereco": "DOM AVELAR - RUA DO FERRO",
+   "alunos": 335,
+   "professores": 18,
+   "etapas": {
+    "CRECHE": "Grupo 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA MARIA NUNES DA SILVA",
+   "endereco": "PROJETO BEBEDOURO - VILA NS1",
+   "alunos": 124,
+   "professores": 10,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA MARIA TERESA BRENNAND COELHO",
+   "endereco": "COHAB VI - RUA NOSSA SENHORA DAS GROTAS",
+   "alunos": 180,
+   "professores": 11,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA MARIA WILZA BARROS",
+   "endereco": "SANTA LUZIA - RUA 01",
+   "alunos": 292,
+   "professores": 21,
+   "etapas": {
+    "CRECHE": "Grupo 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA NADJANILSON BARBOSA FERREIRA",
+   "endereco": "PEDRINHAS - AREA RURA COMUNIDADE PEDRINHAS",
+   "alunos": 89,
+   "professores": 6,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA NOSSO ESPACO",
+   "endereco": "VILA MOCO - RUA DA HARMONIA",
+   "alunos": 88,
+   "professores": 7,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA OSORIO LEONIDAS DE SIQUEIRA",
+   "endereco": "VILA NOVA - PSNC NM-05 - QUADRA U",
+   "alunos": 352,
+   "professores": 27,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA PADRE ZEQUINHA",
+   "endereco": "JOAO DE DEUS - RUA 55, QUADRA D",
+   "alunos": 132,
+   "professores": 7,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA PORTO DE PALHA",
+   "endereco": "PORTO DE PALHA - AVENIDA PRINCIPAL. ÁREA RURAL DE PETROLINA",
+   "alunos": 63,
+   "professores": 4,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA PROFESSORA ELIZANGELA SANTOS OLIVEIRA",
+   "endereco": "TOPAZIO - Rua da Misericôrdia",
+   "alunos": 165,
+   "professores": 12,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA PROFESSORA EVANY CARVALHO FIGUEIREDO",
+   "endereco": "PADRE CICERO - RUA DAS TARTARUGAS",
+   "alunos": 189,
+   "professores": 13,
+   "etapas": {
+    "CRECHE": "Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA PROFESSORA RITA AMORIM",
+   "endereco": "NOVA PETROLINA - RUA G",
+   "alunos": 142,
+   "professores": 10,
+   "etapas": {
+    "CRECHE": "Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA RAIMUNDA BENTA DE JESUS",
+   "endereco": "VALE DO GRANDE RIO - RUA MANOEL DE SA FERRAZ",
+   "alunos": 232,
+   "professores": 16,
+   "etapas": {
+    "CRECHE": "Berçário, Grupos 1 a 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA RITA LUIZA DA SILVA",
+   "endereco": "VILA MARCELA - AVENIDA EDESIO DE CARVALHO",
+   "alunos": 203,
+   "professores": 11,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA ROSICLEA DE LIMA - TIA ROSICLEA",
+   "endereco": "PSNC NM-04 - RUA B",
+   "alunos": 315,
+   "professores": 21,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA TEREZA MARIA DE AMORIM",
+   "endereco": "RIO CORRENTE - RUA DO TAMARINDO",
+   "alunos": 222,
+   "professores": 19,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA TEREZINHA DE ALENCAR LACERDA",
+   "endereco": "JARDIM MARAVILHA - RUA CURRAL QUEIMADO",
+   "alunos": 97,
+   "professores": 8,
+   "etapas": {
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  },
+  {
+   "nome": "NOSSA INFANCIA WALLISSON PEDRO SOUZA DE SA",
+   "endereco": "VIVENDAS I - RUA MORENA BELA",
+   "alunos": 334,
+   "professores": 17,
+   "etapas": {
+    "CRECHE": "Grupos 2 e 3",
+    "PRÉ-ESCOLA": "Grupos 4 e 5"
+   }
+  }
+ ]
+}
