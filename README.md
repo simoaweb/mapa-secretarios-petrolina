@@ -45,3 +45,20 @@ A lei também sobe o porte da unidade nucleada. Essa informação não está no 
 - `dados/planilha_secretarios.csv`: última cópia da planilha usada na comparação (INEP, unidade e nome).
 - `dados/movimentacoes.json`: entradas, saídas e mudanças de cargo ou de unidade, com datas, tiradas da comparação entre as folhas desde janeiro de 2026. É o que define se a vaga abriu e o que aparece em "O que mudou" na ficha de cada unidade. As 10 mais recentes aparecem na janela do mapa. De afastamentos, só ficam os que estão em curso, sem o tipo da licença, e eles não aparecem na janela.
 - `index.html`: o mapa completo, em um único arquivo (usa a biblioteca [Leaflet](https://leafletjs.com/)).
+- `carimbo-carrancode/`: o carimbo do projeto, em todos os formatos, e o gerador (`carranca.mjs`).
+
+## Carimbo Carrancode
+
+Toda página pública leva um carimbo "Entalhado por Carrancode": a carranca deste projeto, com link para https://carrancode.com.br/. O nome entalhado é "Secretários escolares no mapa".
+
+No mapa, o carimbo é bem discreto: formato `canto` com o rosto simplificado de 22 px, sem moldura, preso à área do mapa; no celular, vira uma linha abaixo das movimentações. Em páginas novas, escolha o formato pelo lugar: linha (rodapé), icone (pouco espaço), espia ou redondo (capa), mini (formulário), lateral (margem), canto (tela cheia), cheio (Sobre e erro 404).
+
+Use os arquivos da pasta `carimbo-carrancode/`. Não redesenhe, não troque a frase e não gere outro rosto. A tinta é a cor do texto em volta, e a boca é a variável `--carranca-boca`.
+
+<a href="https://carrancode.com.br/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="carimbo-carrancode/carranca-mini-escura.svg">
+    <img src="carimbo-carrancode/carranca-mini-clara.svg" width="23" height="24" alt="">
+  </picture>
+  Entalhado por Carrancode
+</a>

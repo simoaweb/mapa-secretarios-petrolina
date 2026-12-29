@@ -804,6 +804,102 @@ select{padding-right:4px;text-overflow:ellipsis}
   aside{border-left:0;border-top:1px solid var(--line)}
   .list{max-height:none;overflow:visible}
 }
+/* Carimbo Carrancode, versão 2. A tinta é a cor do texto em volta; a boca é a cor do projeto. */
+:root { --carranca-boca: #1F7A5C; }
+/* Se o projeto troca de tema por classe ou atributo, defina --carranca-boca ali e apague a linha acima. */
+
+.selo-carrancode { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; color: inherit; font: inherit; line-height: 1.25; text-align: left; text-decoration: none; vertical-align: middle; }
+.selo-carrancode .selo-janela { flex: none; display: block; }
+.selo-carrancode .selo-rosto { display: block; width: 45px; height: 48px; transition: transform .2s ease-out; }
+.selo-carrancode .selo-dentro > span { display: block; white-space: nowrap; }
+.selo-carrancode .selo-frase { font-size: 14px; }
+.selo-carrancode .selo-nome { font-size: 17px; font-weight: 600; }
+.selo-carrancode:hover .selo-nome { text-decoration: underline; text-underline-offset: 3px; }
+.selo-carrancode:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.selo-carrancode:active .selo-rosto { transform: scale(.94); }
+
+/* Ícone e canto: só o rosto. O texto se abre com o mouse ou com o foco. Sem mouse, ele se abre ao entrar na tela. */
+.selo-icone, .selo-canto { gap: 0; }
+.selo-icone .selo-texto, .selo-canto .selo-texto { display: grid; grid-template-columns: 1fr; }
+.selo-icone .selo-dentro, .selo-canto .selo-dentro { min-width: 0; overflow: hidden; }
+.selo-icone .selo-dentro > span, .selo-canto .selo-dentro > span { padding-left: 12px; }
+/* Encostado à direita, acrescente a classe selo-direita: o rosto fica parado e o texto se abre para a esquerda. */
+.selo-direita { flex-direction: row-reverse; text-align: right; }
+.selo-direita .selo-dentro > span { padding: 0 12px 0 0; }
+
+/* Espia: o rosto aparece só até os olhos e sobe com o mouse ou com o foco. Fica encostado na borda de baixo. */
+.selo-espia { align-items: flex-end; }
+.selo-espia .selo-janela { overflow: hidden; }
+.selo-espia .selo-texto { padding-bottom: 4px; }
+
+@media (hover: hover) {
+  .selo-icone .selo-texto, .selo-canto .selo-texto { grid-template-columns: 0fr; transition: grid-template-columns .25s ease-out; }
+  .selo-icone:is(:hover, :focus-visible) .selo-texto, .selo-canto:is(:hover, :focus-visible) .selo-texto { grid-template-columns: 1fr; }
+  .selo-espia .selo-rosto { transform: translateY(44%); }
+  .selo-espia .selo-texto { opacity: 0; transition: opacity .2s; }
+  .selo-espia:is(:hover, :focus-visible) .selo-rosto { transform: none; }
+  .selo-espia:is(:hover, :focus-visible) .selo-texto { opacity: 1; }
+}
+@media (hover: none) and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .selo-icone .selo-texto { animation: selo-abre linear both; animation-timeline: view(); animation-range: entry 20% entry 100%; }
+    .selo-espia .selo-rosto { animation: selo-sobe linear both; animation-timeline: view(); animation-range: entry 20% entry 100%; }
+  }
+}
+@keyframes selo-abre { from { grid-template-columns: 0fr; } to { grid-template-columns: 1fr; } }
+@keyframes selo-sobe { from { transform: translateY(44%); } to { transform: none; } }
+
+/* Mini: uma linha só, com o rosto simplificado. */
+.selo-mini { gap: 8px; }
+.selo-mini .selo-rosto { width: 22px; height: 24px; }
+.selo-mini .selo-dentro > span { display: inline; font-size: 14px; }
+
+/* Lateral: em pé, na margem da página. */
+.selo-lateral { writing-mode: vertical-rl; gap: 10px; min-height: 0; min-width: 44px; justify-content: center; }
+.selo-lateral .selo-rosto { width: 30px; height: 33px; }
+.selo-lateral .selo-dentro > span { display: inline; font-size: 14px; }
+
+/* Canto: para telas sem rodapé. Defina --selo-fundo com a cor de fundo da tela. */
+.selo-canto { position: fixed; z-index: 5; right: max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); flex-direction: row-reverse; text-align: right; padding: 8px; background: var(--selo-fundo, Canvas); }
+.selo-canto .selo-rosto { width: 38px; height: 40px; }
+.selo-canto .selo-dentro > span { padding: 0 12px 0 4px; }
+/* Sem mouse, o texto do canto aparece por alguns segundos ao abrir a tela e se recolhe sozinho. */
+@media (hover: none) { .selo-canto .selo-texto { grid-template-columns: 0fr; animation: selo-recolhe 4s ease-in-out; } .selo-canto:focus-visible .selo-texto { grid-template-columns: 1fr; } }
+@keyframes selo-recolhe { 0%, 88% { grid-template-columns: 1fr; } 100% { grid-template-columns: 0fr; } }
+
+/* Redondo: o carimbo de verdade, com o texto em volta. */
+.selo-redondo { position: relative; width: 168px; height: 168px; justify-content: center; }
+.selo-redondo .selo-rosto { width: 72px; height: 77px; }
+.selo-redondo .selo-anel { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; transition: transform .9s cubic-bezier(.3, 0, .1, 1); }
+.selo-redondo text { fill: currentColor; font-size: 17px; font-weight: 600; }
+.selo-redondo:is(:hover, :focus-visible) .selo-anel { transform: rotate(180deg); }
+
+/* Cheio: página Sobre, página de erro, tela de abertura. */
+.selo-cheio { gap: 20px; }
+.selo-cheio .selo-rosto { width: 113px; height: 120px; }
+.selo-cheio .selo-dentro > span { white-space: normal; }
+.selo-cheio .selo-projeto { font-size: 24px; font-weight: 600; margin-bottom: 8px; }
+
+@media (prefers-reduced-motion: reduce) { .selo-carrancode, .selo-carrancode * { transition: none !important; } .selo-redondo .selo-anel { transform: none !important; } }
+@media print {
+  .selo-canto { position: static; }
+  .selo-carrancode .selo-texto { display: block !important; opacity: 1 !important; }
+  .selo-espia .selo-rosto { transform: none !important; }
+  .selo-carrancode .selo-dentro::after { content: "carrancode.com.br"; display: block; font-size: 12px; }
+  .selo-icone .selo-dentro::after { padding-left: 12px; }
+}
+
+/* no mapa: bem discreto. Rosto simplificado de 22px, sem moldura, preso à área do mapa, acima dos créditos e das camadas do Leaflet */
+.mapwrap .selo-canto{position:absolute;z-index:850;right:4px;bottom:36px;min-width:44px;justify-content:center;padding:0 11px;color:var(--muted);--selo-fundo:transparent;border-radius:6px}
+.mapwrap .selo-canto .selo-rosto{width:22px;height:24px;opacity:.6;transition:opacity .2s}
+.mapwrap .selo-canto .selo-dentro>span{display:inline;font-size:var(--t-s);font-weight:500;padding:0}
+.mapwrap .selo-canto .selo-dentro>span:last-child{padding-right:8px}
+.mapwrap .selo-canto:is(:hover,:focus-visible){--selo-fundo:rgba(255,255,255,.92)}
+.mapwrap .selo-canto:is(:hover,:focus-visible) .selo-rosto{opacity:1}
+@media (min-width:821px) and (max-width:1180px){.ficha~.selo-canto{visibility:hidden}}
+/* no celular vira uma linha pequena no fluxo da página, abaixo das movimentações */
+@media (max-width:820px){.mapwrap .selo-canto{position:static;display:flex;flex-direction:row;justify-content:flex-start;gap:8px;text-align:left;padding:0 16px;border-top:1px solid var(--line);border-radius:0;--selo-fundo:var(--land)}
+.mapwrap .selo-canto .selo-texto{display:block;animation:none} .mapwrap .selo-canto .selo-dentro>span:last-child{padding:0}}
 </style>
 </head>
 <body>
@@ -817,6 +913,7 @@ select{padding-right:4px;text-overflow:ellipsis}
         <button type="button" id="movX" aria-expanded="true" aria-controls="movV" aria-label="Recolher a janela" title="Recolher">–</button></header>
       <div class="view" id="movV"><div class="roll" id="movR"></div></div>
     </section>
+    <a class="selo-carrancode selo-canto" href="https://carrancode.com.br/" referrerpolicy="no-referrer"><span class="selo-janela"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -12 160 174" class="selo-rosto" aria-hidden="true" focusable="false"><path fill="currentColor" d="M53 0H107V22H53ZM27 28H40V48H27ZM120 28H133V48H120ZM13 56H40V76H13ZM120 56H147V76H120ZM1 84H40V104H1ZM120 84H159V104H120ZM3 112H40V132H3ZM120 112H157V132H120ZM8 140H40V160H8ZM120 140H152V160H120ZM32 148H128V160H32ZM32 40V-10H46V40ZM114 40V-10H128V40Z"/><path fill="currentColor" fill-rule="evenodd" d="M32 20H128V150H32ZM39.7 37.2H55.4L75.5 66V75.6H64.3ZM120.3 37.2H104.6L84.5 66V75.6H95.7ZM40 96H66.6L53.3 122ZM66.6 96H93.3L80 122ZM93.3 96H120L106.6 122Z"/><path class="selo-boca" fill="var(--carranca-boca, #E5321B)" fill-rule="evenodd" d="M40 96H120V142H40ZM40 96H66.6L53.3 122ZM66.6 96H93.3L80 122ZM93.3 96H120L106.6 122Z"/></svg></span><span class="selo-texto"><span class="selo-dentro"><span class="selo-frase">Entalhado por</span> <span class="selo-nome">Carrancode</span></span></span></a>
   </div>
   <aside>
     <div class="head">
@@ -928,6 +1025,7 @@ function arrumarNomes(){
   // o que já está por cima do mapa também ocupa lugar
   map.getContainer().querySelectorAll(".leaflet-control").forEach(e=>{const r=e.getBoundingClientRect();if(r.width)usados.push([r.left-q.left,r.top-q.top,r.right-q.left,r.bottom-q.top]);});
   const mv=$("mov").getBoundingClientRect();if(!estreita.matches)usados.push([mv.left-q.left,mv.top-q.top,mv.right-q.left,mv.bottom-q.top]);
+  const sl=document.querySelector(".selo-canto").getBoundingClientRect();if(!estreita.matches)usados.push([sl.left-q.left,sl.top-q.top,sl.right-q.left,sl.bottom-q.top]);
   const pts=U.filter(u=>u.m&&map.hasLayer(u.m)).map(u=>map.latLngToContainerPoint(u.m.getLatLng()));
   const bate=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1];
   const por=(t,vagas,pontos)=>{const el=t.getElement&&t.getElement();if(!el||!map.hasLayer(t))return;
